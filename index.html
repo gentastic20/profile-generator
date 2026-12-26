@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Profile Generator — Gen</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>Profile Generator</h1><p>Clean GitHub profile README. Dark / light, frosted blur, no corny shit.</p><button id="mode">Toggle preview dark/light</button></header>
+<main><section class="panel"><h2>Customise</h2>
+<label>Name <input id="name" value="Gen"></label>
+<label>Username <input id="user" value="gentastic20"></label>
+<label>Bio line <input id="bio" value="Making tools I wish existed. Android, Windows, Linux. I like cats. Donations appreciated."></label>
+<label>About <textarea id="about">I make small tools for my phone and laptop, mostly because existing ones annoyed me. If you like something here, use it.</textarea></label>
+<label>Typing lines (one per line)<textarea id="typing">tools i want to exist
+open-source
+fast and fluid
+animation and aesthetic centric</textarea></label>
+<label>Badges (comma separated)<input id="badges" value="Android,Windows,Linux,Kotlin"></label>
+<label>Donate UPI ID <input id="upi" value="gentastic@slc"></label>
+<label>Support line <input id="support" value="If this helped, buy me a coffee."></label>
+<label>Accent <input id="accent" type="color" value="#d9b48f"></label>
+<label>Banner font <select id="font"><option>Georgia,serif</option><option>system-ui,sans-serif</option><option>ui-monospace,monospace</option></select></label>
+<div class="row"><button id="dlReadme">Download README.md</button><button id="dlDark">banner-dark.svg</button><button id="dlLight">banner-light.svg</button><button id="copy">Copy README</button></div>
+<p class="hint">Upload README.md + banner-dark.svg + banner-light.svg (+ your upi-qr.jpeg) to repo named exactly your username.</p></section>
+<section class="preview dark" id="preview"></section></main>
+<script src="app.js"></script></body></html>
